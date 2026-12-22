@@ -1,4 +1,4 @@
-"""Mosquito 3 a.m. line, first draft after team review.
+"""Mosquito 3 a.m. line, revised after team review.
 Names the time, the place in the room and the bite
 spot, with the offered arm skipped for the hidden ankle.
 """
